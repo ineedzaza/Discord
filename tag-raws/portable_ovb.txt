@@ -1,0 +1,30 @@
+{choose:Your video has been processed|The video is ready|Your video has been succeed video|We have finished with video, Your process has been successfully}
+{if:{arg:0}|=|help|then:To list all commands, contact notlltle219 to add an effect}|else:
+{iscript:
+load {media} 0
+{if:{arg:0}|=|huec|then:spin 0 yes no yes}
+{if:{arg:0}|=|rlag|then:gold 0}
+{if:{arg:0}|=|wave|then:wave 0 {args}}
+{if:{arg:0}|=|waveamount|then:wave 0 {args}}
+{if:{arg:0}|=|wavestrength|then:waves 0 {args}}}
+{if:{arg:0}|=|rotate|then:rotate 0 {args}}
+{if:{arg:0}|=|fisheye|then:explode 0}
+{if:{arg:0}|=|caption|then:caption 0 {args}}
+{if:{arg:0}|=|text|then:meme 0 {args}}
+{if:{arg:0}|=|speed|then:speed 0 {args}}
+{if:{arg:0}|=|pitch|then:audiopitch 0 {args}}
+{if:{arg:0}|=|autotune|then:copy 0 0a
+audioputmix 0 0a {args}}
+{if:{arg:0}|=|reverb|then:audioreverb 0 {args}}
+{if:{arg:0}|=|hue|then:hueshifthsv 0 {args}}
+{if:{arg:0}|=|crush|then:audiotremolo 0 {args}}
+{if:{arg:0}|=|shake|then:shake 0 {args} true}
+{if:{arg:0}|=|hmirror|then:haah 0}
+{if:{arg:0}|=|vmirror|then:woow 0}
+{if:{arg:0}|=|hflip|then:flop 0}
+{if:{arg:0}|=|vflip|then:flip 0}
+{if:{arg:0}|=|stutter|then:shuffle 0}
+{if:{arg:0}|=|acid|then:hueshifthsv 0 100 {args}}
+{if:{arg:0}|=|ytp|then:shuffle 0}
+render 0 default ovb
+}
